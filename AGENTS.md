@@ -1,5 +1,7 @@
 # 工程图学研习 · 作图讲义制作规范
 
+主动读取 [通用 AI 协作方法](https://github.com/Annouimo-Atlas/methodology/blob/main/AGENTS.md) 和 [学习与研究协作方法](https://github.com/Annouimo-Atlas/methodology/blob/main/学习与研究/AGENTS.md)。以下保留本项目特有的作图与讲义交付约定。
+
 给出原题和希望讲解的小问，并请 Agent 阅读本文件、[配置指南](tools/README.md)和仓库中的题目配置。交付一份可离线打开的 HTML，包含已知图、分步作图和完成图。空间题配可旋转空间图。
 
 ## 先解题，再画图
